@@ -14,6 +14,7 @@ public class PracticaDeProgra1 {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         
+        //Programa negativo-positivo
         System.out.println("Ingrese su numero:");
         int numero = sc.nextInt();
         
@@ -23,11 +24,28 @@ public class PracticaDeProgra1 {
         
         }
       
+      //Programa edad para votar  
       System.out.println("Ingrese su edad:");
       int edad = sc.nextInt();
       
       if (edad >=18){
           System.out.println("Puede votar");
       }  
+      
+      //Calculadora básica
+      int opcion = sc.nextInt();
+      
+      switch (opcion){
+          case 1:
+              System.out.println("SUMA");
+              System.out.println("Ingrese su primer numero");
+              double Num1 = sc.nextDouble();
+              System.out.println("Ingrese su segundo numero:");
+              double Num2 = sc.nextDouble();
+              double Num3 = (Num1 + Num2);
+              System.out.println("Resultado: " + Num3);
+          case 2:
+              
+      }
     }
 }
